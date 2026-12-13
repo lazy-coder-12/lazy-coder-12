@@ -1,4 +1,4 @@
-![Anurag Verma, UI/UX designer](./banner.png)
+![Anurag Verma, UI/UX designer](assets/banner-image.png)
 
 # Hi, I'm Anurag 👋
 
