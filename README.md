@@ -12,7 +12,7 @@ so my work doesn't stop at the mockup.
 | Project | What it is |
 | --- | --- |
 | [portfolio-v1.0](https://github.com/lazy-coder-12/portfolio-v1.0) | My portfolio site, designed and built by me. TypeScript. |
-| [icon-stack](https://github.com/lazy-coder-12/icon-stack) | Icon tool for designers and devs. JavaScript. |
+| [yoink-icons](https://github.com/lazy-coder-12/icon-stack) | Icon tool for designers and devs. JavaScript. |
 | rippl | Case study on my portfolio. |
 
 ## 🧠 How I work
